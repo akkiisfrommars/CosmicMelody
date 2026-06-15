@@ -1,0 +1,2 @@
+# No external Python dependencies required for this project.
+# This file is included to satisfy the project structure requirement.
